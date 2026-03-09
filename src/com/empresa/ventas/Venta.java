@@ -5,8 +5,14 @@ public class Venta {
         return producto.getPrecio() * cantidad;
     }
 
+<<<<<<< HEAD
     public double calcularTotalConDescuento(Producto producto, int cantidad, double descuento) {
         double total = calcularTotal(producto, cantidad);
         return total - (total * descuento);
+=======
+    public double calcularTotalConImpuesto(Producto producto, int cantidad, double impuesto) {
+        double total = calcularTotal(producto, cantidad);
+        return total + (total * impuesto);
+>>>>>>> impuestos
     }
 }

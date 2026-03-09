@@ -5,5 +5,6 @@ public class Main {
         Producto p = new Producto("Zapatillas", 50);
         Venta v = new Venta();
         System.out.println("Total con descuento: " + v.calcularTotalConDescuento(p, 2, 0.10));
+        System.out.println("Total con impuestos: " + v.calcularTotal(p, 2) * 0.21);
     }
 }
